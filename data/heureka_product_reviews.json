@@ -1,9 +1,9 @@
 {
-  "generated_at": 1796178649,
+  "generated_at": 1796265103,
   "stats": {
-    "products_count": 46,
-    "raw_reviews_in_feed": 46,
-    "saved_reviews": 46,
+    "products_count": 43,
+    "raw_reviews_in_feed": 43,
+    "saved_reviews": 43,
     "duplicates_within_product_skipped": 0,
     "cross_product_duplicates_count": 4
   },
@@ -50,11 +50,6 @@
         "ean": "8597593137722",
         "url": "https://www.express-servis.cz/p/displej-samsung-galaxy-a55-a556-2024-oled-refurbished-s-ramem-ledove-modry?utm_source=heureka",
         "product_name": "Displej Samsung Galaxy A55 (A556 / 2024) – OLED Refurbished s rámem – ledově modrý SAM4382"
-      },
-      {
-        "ean": "8597593127174",
-        "url": "https://www.express-servis.cz/p/displej-samsung-galaxy-a55-a556-2024-6-62-oled-aftermarket-plus-s-ramem-modry?utm_source=heureka",
-        "product_name": "Displej Samsung Galaxy A55 (A556 / 2024) 6,62\" – OLED Aftermarket Plus s rámem – modrý SAM3327"
       },
       {
         "ean": "8597593127181",
@@ -129,26 +124,6 @@
       ]
     },
     {
-      "product_name": "Baterie PlayStation 5 (LIP1708) GM0554",
-      "url": "https://www.express-servis.cz/p/baterie-playstation-5-lip1708?utm_source=heureka",
-      "price": 188.0,
-      "ean": "8597593046260",
-      "reviews_count": 1,
-      "reviews": [
-        {
-          "rating_id": "23619510",
-          "rating_id_type": "product",
-          "unix_timestamp": 1794247475,
-          "rating": 4.5,
-          "pros": "",
-          "cons": "",
-          "summary": "",
-          "recommends": "",
-          "fingerprint": "e743150a9a1fb8447ac1012d426fe560b1ecccbc"
-        }
-      ]
-    },
-    {
       "product_name": "Sada pinzet Jakemy JM-T11 – antistatické, žáruvzdorné – rovná / špičatá / zahnutá – 3 ks TL0259",
       "url": "https://www.express-servis.cz/p/sada-pinzet-jakemy-jm-t11-antistaticke-3-ks?utm_source=heureka",
       "price": 116.0,
@@ -211,7 +186,7 @@
     {
       "product_name": "Displej Google Pixel 7 Pro – OLED Refurbished – se čtečkou otisku prstu – bez rámu PIX0780",
       "url": "https://www.express-servis.cz/p/displej-google-pixel-7-pro-oled-refurbished-bez-ramu?utm_source=heureka",
-      "price": 4157.0,
+      "price": 4595.0,
       "ean": "8597593084279",
       "reviews_count": 1,
       "reviews": [
@@ -291,7 +266,7 @@
     {
       "product_name": "IC čip správy napájení PMIC Nintendo Switch / Switch OLED (MAX77620AEWJ+T) GM0178",
       "url": "https://www.express-servis.cz/p/ic-cip-spravy-napajeni-pmic-nintendo-switch-switch-oled-max77620aewj-t?utm_source=heureka",
-      "price": 138.0,
+      "price": 137.0,
       "ean": "8597593042507",
       "reviews_count": 1,
       "reviews": [
@@ -311,7 +286,7 @@
     {
       "product_name": "3D joystick Xbox One / Series X s Hall senzory - zelený GM0090",
       "url": "https://www.express-servis.cz/p/3d-joystick-xbox-one-series-x-s-hall-senzory-zeleny?utm_source=heureka",
-      "price": 123.0,
+      "price": 124.0,
       "ean": "8597593022271",
       "reviews_count": 1,
       "reviews": [
@@ -351,7 +326,7 @@
     {
       "product_name": "Epico Ochranné sklo zadní kamery pro iPhone 14 / 14 Plus 69412151000003",
       "url": "https://www.express-servis.cz/p/epico-zadni-sklo-kamery-iphone-1414-plus?utm_source=heureka",
-      "price": 280.0,
+      "price": 281.0,
       "ean": "8596049169577",
       "reviews_count": 1,
       "reviews": [
@@ -529,26 +504,6 @@
       ]
     },
     {
-      "product_name": "Displej Samsung Galaxy A55 (A556 / 2024) 6,62\" – OLED Aftermarket Plus s rámem – modrý SAM3327",
-      "url": "https://www.express-servis.cz/p/displej-samsung-galaxy-a55-a556-2024-6-62-oled-aftermarket-plus-s-ramem-modry?utm_source=heureka",
-      "price": 926.0,
-      "ean": "8597593127174",
-      "reviews_count": 1,
-      "reviews": [
-        {
-          "rating_id": "23251609",
-          "rating_id_type": "product",
-          "unix_timestamp": 1790238176,
-          "rating": 5.0,
-          "pros": "",
-          "cons": "",
-          "summary": "",
-          "recommends": "",
-          "fingerprint": "f115d46f25216d2d0f7fe42bfe5d53279a67f382"
-        }
-      ]
-    },
-    {
       "product_name": "LCD displej Samsung Galaxy A55 (A556 / 2024) – Incell Aftermarket – s rámem – námořnicky modrý SAM3328",
       "url": "https://www.express-servis.cz/p/lcd-displej-samsung-galaxy-a55-a556-2024-incell-aftermarket-s-ramem-namornicky-modry?utm_source=heureka",
       "price": 511.0,
@@ -631,7 +586,7 @@
     {
       "product_name": "Sklíčko zadní kamery s podlepením Samsung Galaxy A36 5G (A366 / 2025) SAM2367",
       "url": "https://www.express-servis.cz/p/sklicko-zadni-kamery-s-podlepenim-samsung-galaxy-a36-5g-a366-2025?utm_source=heureka",
-      "price": 53.0,
+      "price": 54.0,
       "ean": "8597593109064",
       "reviews_count": 1,
       "reviews": [
@@ -691,7 +646,7 @@
     {
       "product_name": "Therabody JetBoots PRO Plus - Small JB0004130-3A1S",
       "url": "https://www.express-servis.cz/p/therabody-jetboots-pro-plus-regeneracni-boty-1?utm_source=heureka",
-      "price": 22428.0,
+      "price": 26491.0,
       "ean": "840295409276",
       "reviews_count": 1,
       "reviews": [
@@ -809,29 +764,9 @@
       ]
     },
     {
-      "product_name": "Baterie iPhone SE 2016 BT0001",
-      "url": "https://www.express-servis.cz/p/baterie-iphone-se-2016?utm_source=heureka",
-      "price": 114.0,
-      "ean": "8597593010803",
-      "reviews_count": 1,
-      "reviews": [
-        {
-          "rating_id": "22966570",
-          "rating_id_type": "product",
-          "unix_timestamp": 1786540145,
-          "rating": 5.0,
-          "pros": "",
-          "cons": "",
-          "summary": "Baterie se chová korektně.",
-          "recommends": "1",
-          "fingerprint": "5d58edae30277ecda165f8ef5c8df970860e6b15"
-        }
-      ]
-    },
-    {
       "product_name": "Baterie iPhone 13 Pro - podpora konfigurace BT0141",
       "url": "https://www.express-servis.cz/p/baterie-iphone-13-pro-podpora-konfigurace?utm_source=heureka",
-      "price": 480.0,
+      "price": 479.0,
       "ean": "8597593013187",
       "reviews_count": 1,
       "reviews": [
@@ -911,7 +846,7 @@
     {
       "product_name": "Flex kabel MagSafe napájecího konektoru MacBook Air 13\" (A2681 / 2022) MAC0060",
       "url": "https://www.express-servis.cz/p/flex-kabel-magsafe-napajeciho-konektoru-macbook-air-13-a2681-2022?utm_source=heureka",
-      "price": 152.0,
+      "price": 151.0,
       "ean": "8597593012333",
       "reviews_count": 1,
       "reviews": [
@@ -991,7 +926,7 @@
     {
       "product_name": "Epico UltraBoard klávesnice EK40 - iPad 10,9\" /11\" CZ, černá 73711101300024",
       "url": "https://www.express-servis.cz/p/epico-ultraboard-ek40-klavesnice-pro-ipad-s-trackpadem?utm_source=heureka",
-      "price": 2428.0,
+      "price": 2405.0,
       "ean": "8596049201376",
       "reviews_count": 1,
       "reviews": [
