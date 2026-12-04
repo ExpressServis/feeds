@@ -1,9 +1,9 @@
 {
-  "generated_at": 1796265103,
+  "generated_at": 1796351078,
   "stats": {
-    "products_count": 43,
-    "raw_reviews_in_feed": 43,
-    "saved_reviews": 43,
+    "products_count": 42,
+    "raw_reviews_in_feed": 42,
+    "saved_reviews": 42,
     "duplicates_within_product_skipped": 0,
     "cross_product_duplicates_count": 4
   },
@@ -266,7 +266,7 @@
     {
       "product_name": "IC čip správy napájení PMIC Nintendo Switch / Switch OLED (MAX77620AEWJ+T) GM0178",
       "url": "https://www.express-servis.cz/p/ic-cip-spravy-napajeni-pmic-nintendo-switch-switch-oled-max77620aewj-t?utm_source=heureka",
-      "price": 137.0,
+      "price": 138.0,
       "ean": "8597593042507",
       "reviews_count": 1,
       "reviews": [
@@ -286,7 +286,7 @@
     {
       "product_name": "3D joystick Xbox One / Series X s Hall senzory - zelený GM0090",
       "url": "https://www.express-servis.cz/p/3d-joystick-xbox-one-series-x-s-hall-senzory-zeleny?utm_source=heureka",
-      "price": 124.0,
+      "price": 123.0,
       "ean": "8597593022271",
       "reviews_count": 1,
       "reviews": [
@@ -326,7 +326,7 @@
     {
       "product_name": "Epico Ochranné sklo zadní kamery pro iPhone 14 / 14 Plus 69412151000003",
       "url": "https://www.express-servis.cz/p/epico-zadni-sklo-kamery-iphone-1414-plus?utm_source=heureka",
-      "price": 281.0,
+      "price": 280.0,
       "ean": "8596049169577",
       "reviews_count": 1,
       "reviews": [
@@ -406,7 +406,7 @@
     {
       "product_name": "Audio Board MacBook Air 13\" (A2337 / 2020) – Apple Genuine – stříbrné MAC0540",
       "url": "https://www.express-servis.cz/p/audio-board-macbook-air-13-a2337-2020-apple-genuine-stribrne?utm_source=heureka",
-      "price": 331.0,
+      "price": 330.0,
       "ean": "8597593039774",
       "reviews_count": 1,
       "reviews": [
@@ -586,7 +586,7 @@
     {
       "product_name": "Sklíčko zadní kamery s podlepením Samsung Galaxy A36 5G (A366 / 2025) SAM2367",
       "url": "https://www.express-servis.cz/p/sklicko-zadni-kamery-s-podlepenim-samsung-galaxy-a36-5g-a366-2025?utm_source=heureka",
-      "price": 54.0,
+      "price": 53.0,
       "ean": "8597593109064",
       "reviews_count": 1,
       "reviews": [
@@ -766,7 +766,7 @@
     {
       "product_name": "Baterie iPhone 13 Pro - podpora konfigurace BT0141",
       "url": "https://www.express-servis.cz/p/baterie-iphone-13-pro-podpora-konfigurace?utm_source=heureka",
-      "price": 479.0,
+      "price": 480.0,
       "ean": "8597593013187",
       "reviews_count": 1,
       "reviews": [
@@ -920,26 +920,6 @@
           "summary": "",
           "recommends": "",
           "fingerprint": "a5f12fb92d7b877fecf8d05bf1be16cc9a79ebf8"
-        }
-      ]
-    },
-    {
-      "product_name": "Epico UltraBoard klávesnice EK40 - iPad 10,9\" /11\" CZ, černá 73711101300024",
-      "url": "https://www.express-servis.cz/p/epico-ultraboard-ek40-klavesnice-pro-ipad-s-trackpadem?utm_source=heureka",
-      "price": 2405.0,
-      "ean": "8596049201376",
-      "reviews_count": 1,
-      "reviews": [
-        {
-          "rating_id": "22474390",
-          "rating_id_type": "product",
-          "unix_timestamp": 1780496424,
-          "rating": 5.0,
-          "pros": "",
-          "cons": "",
-          "summary": "Vybrala jsem Epico UltraBoard EK40 pro iPad 10,9 nejen z důvodu, že má českou klávesnici. Klávesnice není naštěstí z PVC, ale kovová. Takže super.",
-          "recommends": "1",
-          "fingerprint": "2606a0321006b85e460544fb6d3f62c15586e26d"
         }
       ]
     }
