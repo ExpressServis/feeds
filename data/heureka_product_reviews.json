@@ -1,9 +1,9 @@
 {
-  "generated_at": 1796696560,
+  "generated_at": 1796782934,
   "stats": {
-    "products_count": 42,
-    "raw_reviews_in_feed": 42,
-    "saved_reviews": 42,
+    "products_count": 43,
+    "raw_reviews_in_feed": 43,
+    "saved_reviews": 43,
     "duplicates_within_product_skipped": 0,
     "cross_product_duplicates_count": 4
   },
@@ -120,6 +120,26 @@
           "summary": "super",
           "recommends": "1",
           "fingerprint": "53983f1ceb2d3aec6a2ee5149bad1d928d646129"
+        }
+      ]
+    },
+    {
+      "product_name": "Baterie PlayStation 5 (LIP1708) GM0554",
+      "url": "https://www.express-servis.cz/p/baterie-playstation-5-lip1708?utm_source=heureka",
+      "price": 188.0,
+      "ean": "8597593046260",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "23619510",
+          "rating_id_type": "product",
+          "unix_timestamp": 1794247475,
+          "rating": 4.5,
+          "pros": "",
+          "cons": "",
+          "summary": "",
+          "recommends": "",
+          "fingerprint": "e743150a9a1fb8447ac1012d426fe560b1ecccbc"
         }
       ]
     },
@@ -286,7 +306,7 @@
     {
       "product_name": "3D joystick Xbox One / Series X s Hall senzory - zelený GM0090",
       "url": "https://www.express-servis.cz/p/3d-joystick-xbox-one-series-x-s-hall-senzory-zeleny?utm_source=heureka",
-      "price": 123.0,
+      "price": 124.0,
       "ean": "8597593022271",
       "reviews_count": 1,
       "reviews": [
@@ -306,7 +326,7 @@
     {
       "product_name": "IC čip Buck regulátor MAX77812 Nintendo Switch Lite / Switch OLED GM0303",
       "url": "https://www.express-servis.cz/p/ic-cip-buck-regulator-max77812-nintendo-switch-lite-switch-oled?utm_source=heureka",
-      "price": 145.0,
+      "price": 144.0,
       "ean": "8597593043757",
       "reviews_count": 1,
       "reviews": [
@@ -346,7 +366,7 @@
     {
       "product_name": "3D analogový kryt joysticku (thumbstick) Meta Quest 3 / Quest 3S GM0111",
       "url": "https://www.express-servis.cz/p/3d-analogovy-kryt-joysticku-thumbstick-meta-quest-3-quest-3s?utm_source=heureka",
-      "price": 410.0,
+      "price": 409.0,
       "ean": "8597593041753",
       "reviews_count": 1,
       "reviews": [
@@ -406,7 +426,7 @@
     {
       "product_name": "Audio Board MacBook Air 13\" (A2337 / 2020) – Apple Genuine – stříbrné MAC0540",
       "url": "https://www.express-servis.cz/p/audio-board-macbook-air-13-a2337-2020-apple-genuine-stribrne?utm_source=heureka",
-      "price": 331.0,
+      "price": 330.0,
       "ean": "8597593039774",
       "reviews_count": 1,
       "reviews": [
@@ -686,7 +706,7 @@
     {
       "product_name": "FD Blades Razor Blades - 5ks balení TL0073",
       "url": "https://www.express-servis.cz/p/fd-blades-razor-blades-5ks-kvalitni-cepele?utm_source=heureka",
-      "price": 6.0,
+      "price": 5.0,
       "ean": "8597593021137",
       "reviews_count": 1,
       "reviews": [
