@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797128828,
+  "generated_at": 1797215294,
   "stats": {
     "products_count": 45,
     "raw_reviews_in_feed": 45,
@@ -91,8 +91,8 @@
       "reviews_count": 1,
       "reviews": [
         {
-          "rating_id": "16586844",
-          "rating_id_type": "offer",
+          "rating_id": "23892346",
+          "rating_id_type": "product",
           "unix_timestamp": 1797091363,
           "rating": 5.0,
           "pros": "",
@@ -111,8 +111,8 @@
       "reviews_count": 1,
       "reviews": [
         {
-          "rating_id": "16585916",
-          "rating_id_type": "offer",
+          "rating_id": "23892212",
+          "rating_id_type": "product",
           "unix_timestamp": 1797066204,
           "rating": 5.0,
           "pros": "",
@@ -346,7 +346,7 @@
     {
       "product_name": "3D joystick Xbox One / Series X s Hall senzory - zelený GM0090",
       "url": "https://www.express-servis.cz/p/3d-joystick-xbox-one-series-x-s-hall-senzory-zeleny?utm_source=heureka",
-      "price": 124.0,
+      "price": 123.0,
       "ean": "8597593022271",
       "reviews_count": 1,
       "reviews": [
@@ -366,7 +366,7 @@
     {
       "product_name": "IC čip Buck regulátor MAX77812 Nintendo Switch Lite / Switch OLED GM0303",
       "url": "https://www.express-servis.cz/p/ic-cip-buck-regulator-max77812-nintendo-switch-lite-switch-oled?utm_source=heureka",
-      "price": 145.0,
+      "price": 144.0,
       "ean": "8597593043757",
       "reviews_count": 1,
       "reviews": [
@@ -406,7 +406,7 @@
     {
       "product_name": "3D analogový kryt joysticku (thumbstick) Meta Quest 3 / Quest 3S GM0111",
       "url": "https://www.express-servis.cz/p/3d-analogovy-kryt-joysticku-thumbstick-meta-quest-3-quest-3s?utm_source=heureka",
-      "price": 410.0,
+      "price": 409.0,
       "ean": "8597593041753",
       "reviews_count": 1,
       "reviews": [
@@ -466,7 +466,7 @@
     {
       "product_name": "Audio Board MacBook Air 13\" (A2337 / 2020) – Apple Genuine – stříbrné MAC0540",
       "url": "https://www.express-servis.cz/p/audio-board-macbook-air-13-a2337-2020-apple-genuine-stribrne?utm_source=heureka",
-      "price": 331.0,
+      "price": 330.0,
       "ean": "8597593039774",
       "reviews_count": 1,
       "reviews": [
@@ -606,7 +606,7 @@
     {
       "product_name": "Lepidlo T-7000 Suxun 15 ml černé TL0056",
       "url": "https://www.express-servis.cz/p/lepidlo-t-7000-suxun-cerne-15-ml?utm_source=heureka",
-      "price": 79.0,
+      "price": 78.0,
       "ean": "8597593013675",
       "reviews_count": 1,
       "reviews": [
@@ -946,7 +946,7 @@
     {
       "product_name": "BAKU B-7000 Lepidlo 50g",
       "url": "https://www.express-servis.cz/p/lepidlo-b-7000-50ml-transparentni?utm_source=heureka",
-      "price": 94.0,
+      "price": 95.0,
       "ean": "8596115571044",
       "reviews_count": 1,
       "reviews": [
