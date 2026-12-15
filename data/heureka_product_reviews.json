@@ -1,9 +1,9 @@
 {
-  "generated_at": 1797215294,
+  "generated_at": 1797301611,
   "stats": {
-    "products_count": 45,
-    "raw_reviews_in_feed": 45,
-    "saved_reviews": 45,
+    "products_count": 46,
+    "raw_reviews_in_feed": 46,
+    "saved_reviews": 46,
     "duplicates_within_product_skipped": 0,
     "cross_product_duplicates_count": 4
   },
@@ -140,6 +140,26 @@
           "summary": "",
           "recommends": "1",
           "fingerprint": "27d2670a8d2ecc0321ecdc4f2d10df7240d7e370"
+        }
+      ]
+    },
+    {
+      "product_name": "Kryt ovladače PlayStation 5 – GTA6 (Grand Theft Auto VI) – sada 2 ks GM0824",
+      "url": "https://www.express-servis.cz/p/kryt-ovladace-playstation-5-gta6-grand-theft-auto-vi-sada-2-ks?utm_source=heureka",
+      "price": 397.0,
+      "ean": "8597593049247",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "23728433",
+          "rating_id_type": "product",
+          "unix_timestamp": 1795381854,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "",
+          "recommends": "",
+          "fingerprint": "29af92f458eef61c9151cff4996234abd34019f4"
         }
       ]
     },
@@ -386,7 +406,7 @@
     {
       "product_name": "Epico Ochranné sklo zadní kamery pro iPhone 14 / 14 Plus 69412151000003",
       "url": "https://www.express-servis.cz/p/epico-zadni-sklo-kamery-iphone-1414-plus?utm_source=heureka",
-      "price": 280.0,
+      "price": 281.0,
       "ean": "8596049169577",
       "reviews_count": 1,
       "reviews": [
@@ -946,7 +966,7 @@
     {
       "product_name": "BAKU B-7000 Lepidlo 50g",
       "url": "https://www.express-servis.cz/p/lepidlo-b-7000-50ml-transparentni?utm_source=heureka",
-      "price": 95.0,
+      "price": 97.0,
       "ean": "8596115571044",
       "reviews_count": 1,
       "reviews": [
