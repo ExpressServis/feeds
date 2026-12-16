@@ -1,9 +1,9 @@
 {
-  "generated_at": 1797301611,
+  "generated_at": 1797387545,
   "stats": {
-    "products_count": 46,
-    "raw_reviews_in_feed": 46,
-    "saved_reviews": 46,
+    "products_count": 47,
+    "raw_reviews_in_feed": 47,
+    "saved_reviews": 47,
     "duplicates_within_product_skipped": 0,
     "cross_product_duplicates_count": 4
   },
@@ -83,6 +83,26 @@
     ]
   },
   "products": [
+    {
+      "product_name": "Kryt Apple iPhone 13 Mini zadní sklo bílé",
+      "url": "https://www.express-servis.cz/p/zadni-sklo-iphone-13-mini-bile?utm_source=heureka",
+      "price": 238.0,
+      "ean": "8597593010018",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "16596171",
+          "rating_id_type": "offer",
+          "unix_timestamp": 1797357783,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "",
+          "recommends": "",
+          "fingerprint": "73fd43aa3d102d4c96ce5e16f635a035f2cdcbc8"
+        }
+      ]
+    },
     {
       "product_name": "Sluchátko Xiaomi Redmi Note 13 4G XIA1084",
       "url": "https://www.express-servis.cz/p/sluchatko-xiaomi-redmi-note-13-4g?utm_source=heureka",
@@ -346,7 +366,7 @@
     {
       "product_name": "IC čip správy napájení PMIC Nintendo Switch / Switch OLED (MAX77620AEWJ+T) GM0178",
       "url": "https://www.express-servis.cz/p/ic-cip-spravy-napajeni-pmic-nintendo-switch-switch-oled-max77620aewj-t?utm_source=heureka",
-      "price": 138.0,
+      "price": 137.0,
       "ean": "8597593042507",
       "reviews_count": 1,
       "reviews": [
@@ -366,7 +386,7 @@
     {
       "product_name": "3D joystick Xbox One / Series X s Hall senzory - zelený GM0090",
       "url": "https://www.express-servis.cz/p/3d-joystick-xbox-one-series-x-s-hall-senzory-zeleny?utm_source=heureka",
-      "price": 123.0,
+      "price": 124.0,
       "ean": "8597593022271",
       "reviews_count": 1,
       "reviews": [
@@ -386,7 +406,7 @@
     {
       "product_name": "IC čip Buck regulátor MAX77812 Nintendo Switch Lite / Switch OLED GM0303",
       "url": "https://www.express-servis.cz/p/ic-cip-buck-regulator-max77812-nintendo-switch-lite-switch-oled?utm_source=heureka",
-      "price": 144.0,
+      "price": 145.0,
       "ean": "8597593043757",
       "reviews_count": 1,
       "reviews": [
@@ -406,7 +426,7 @@
     {
       "product_name": "Epico Ochranné sklo zadní kamery pro iPhone 14 / 14 Plus 69412151000003",
       "url": "https://www.express-servis.cz/p/epico-zadni-sklo-kamery-iphone-1414-plus?utm_source=heureka",
-      "price": 281.0,
+      "price": 280.0,
       "ean": "8596049169577",
       "reviews_count": 1,
       "reviews": [
@@ -426,7 +446,7 @@
     {
       "product_name": "3D analogový kryt joysticku (thumbstick) Meta Quest 3 / Quest 3S GM0111",
       "url": "https://www.express-servis.cz/p/3d-analogovy-kryt-joysticku-thumbstick-meta-quest-3-quest-3s?utm_source=heureka",
-      "price": 409.0,
+      "price": 410.0,
       "ean": "8597593041753",
       "reviews_count": 1,
       "reviews": [
@@ -486,7 +506,7 @@
     {
       "product_name": "Audio Board MacBook Air 13\" (A2337 / 2020) – Apple Genuine – stříbrné MAC0540",
       "url": "https://www.express-servis.cz/p/audio-board-macbook-air-13-a2337-2020-apple-genuine-stribrne?utm_source=heureka",
-      "price": 330.0,
+      "price": 331.0,
       "ean": "8597593039774",
       "reviews_count": 1,
       "reviews": [
@@ -606,7 +626,7 @@
     {
       "product_name": "Dotykový digitizér iPad 3 / iPad 4 – předinstalované tlačítko Home pro iPad 4 – Aftermarket Plus – černý IPD1467",
       "url": "https://www.express-servis.cz/p/dotykovy-digitizer-ipad-3-ipad-4-cerny-aftermarket?utm_source=heureka",
-      "price": 174.0,
+      "price": 173.0,
       "ean": "8597593074638",
       "reviews_count": 1,
       "reviews": [
@@ -626,7 +646,7 @@
     {
       "product_name": "Lepidlo T-7000 Suxun 15 ml černé TL0056",
       "url": "https://www.express-servis.cz/p/lepidlo-t-7000-suxun-cerne-15-ml?utm_source=heureka",
-      "price": 78.0,
+      "price": 79.0,
       "ean": "8597593013675",
       "reviews_count": 1,
       "reviews": [
@@ -666,7 +686,7 @@
     {
       "product_name": "Sklíčko zadní kamery s podlepením Samsung Galaxy A36 5G (A366 / 2025) SAM2367",
       "url": "https://www.express-servis.cz/p/sklicko-zadni-kamery-s-podlepenim-samsung-galaxy-a36-5g-a366-2025?utm_source=heureka",
-      "price": 53.0,
+      "price": 54.0,
       "ean": "8597593109064",
       "reviews_count": 1,
       "reviews": [
@@ -846,7 +866,7 @@
     {
       "product_name": "Baterie iPhone 13 Pro - podpora konfigurace BT0141",
       "url": "https://www.express-servis.cz/p/baterie-iphone-13-pro-podpora-konfigurace?utm_source=heureka",
-      "price": 480.0,
+      "price": 479.0,
       "ean": "8597593013187",
       "reviews_count": 1,
       "reviews": [
@@ -966,7 +986,7 @@
     {
       "product_name": "BAKU B-7000 Lepidlo 50g",
       "url": "https://www.express-servis.cz/p/lepidlo-b-7000-50ml-transparentni?utm_source=heureka",
-      "price": 97.0,
+      "price": 96.0,
       "ean": "8596115571044",
       "reviews_count": 1,
       "reviews": [
