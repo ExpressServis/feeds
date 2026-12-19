@@ -1,9 +1,9 @@
 {
-  "generated_at": 1797560398,
+  "generated_at": 1797646756,
   "stats": {
-    "products_count": 46,
-    "raw_reviews_in_feed": 46,
-    "saved_reviews": 46,
+    "products_count": 48,
+    "raw_reviews_in_feed": 48,
+    "saved_reviews": 48,
     "duplicates_within_product_skipped": 0,
     "cross_product_duplicates_count": 4
   },
@@ -50,6 +50,16 @@
         "ean": "8597593137722",
         "url": "https://www.express-servis.cz/p/displej-samsung-galaxy-a55-a556-2024-oled-refurbished-s-ramem-ledove-modry?utm_source=heureka",
         "product_name": "Displej Samsung Galaxy A55 (A556 / 2024) – OLED Refurbished s rámem – ledově modrý SAM4382"
+      },
+      {
+        "ean": "8597593127174",
+        "url": "https://www.express-servis.cz/p/displej-samsung-galaxy-a55-a556-2024-6-62-oled-aftermarket-plus-s-ramem-modry?utm_source=heureka",
+        "product_name": "Displej Samsung Galaxy A55 (A556 / 2024) 6,62\" – OLED Aftermarket Plus s rámem – modrý SAM3327"
+      },
+      {
+        "ean": "8597593127181",
+        "url": "https://www.express-servis.cz/p/lcd-displej-samsung-galaxy-a55-a556-2024-incell-aftermarket-s-ramem-namornicky-modry?utm_source=heureka",
+        "product_name": "LCD displej Samsung Galaxy A55 (A556 / 2024) – Incell Aftermarket – s rámem – námořnicky modrý SAM3328"
       }
     ],
     "b7369b9d05cbf910b7d41e9848cd75bb14f75e84": [
@@ -101,7 +111,7 @@
     {
       "product_name": "Sluchátko Xiaomi Redmi Note 13 4G XIA1084",
       "url": "https://www.express-servis.cz/p/sluchatko-xiaomi-redmi-note-13-4g?utm_source=heureka",
-      "price": 92.0,
+      "price": 93.0,
       "ean": "8597593211521",
       "reviews_count": 1,
       "reviews": [
@@ -241,7 +251,7 @@
     {
       "product_name": "Tactical MagForce Relief bezdrátová powerbanka 10000mAh 57983125419",
       "url": "https://www.express-servis.cz/p/tactical-magforce-relief-10000mah-bezdratova?utm_source=heureka",
-      "price": 692.0,
+      "price": 911.0,
       "ean": "8596311276873",
       "reviews_count": 1,
       "reviews": [
@@ -341,7 +351,7 @@
     {
       "product_name": "Epico UNUM Aramid pouzdro pro AirPods Pro 3 - černá 94411191300001",
       "url": "https://www.express-servis.cz/p/epico-unum-aramid-pouzdro-airpods-pro-3-cerna?utm_source=heureka",
-      "price": 884.0,
+      "price": 911.0,
       "ean": "8596049203301",
       "reviews_count": 1,
       "reviews": [
@@ -381,7 +391,7 @@
     {
       "product_name": "3D joystick Xbox One / Series X s Hall senzory - zelený GM0090",
       "url": "https://www.express-servis.cz/p/3d-joystick-xbox-one-series-x-s-hall-senzory-zeleny?utm_source=heureka",
-      "price": 124.0,
+      "price": 123.0,
       "ean": "8597593022271",
       "reviews_count": 1,
       "reviews": [
@@ -401,7 +411,7 @@
     {
       "product_name": "IC čip Buck regulátor MAX77812 Nintendo Switch Lite / Switch OLED GM0303",
       "url": "https://www.express-servis.cz/p/ic-cip-buck-regulator-max77812-nintendo-switch-lite-switch-oled?utm_source=heureka",
-      "price": 144.0,
+      "price": 145.0,
       "ean": "8597593043757",
       "reviews_count": 1,
       "reviews": [
@@ -421,7 +431,7 @@
     {
       "product_name": "Epico Ochranné sklo zadní kamery pro iPhone 14 / 14 Plus 69412151000003",
       "url": "https://www.express-servis.cz/p/epico-zadni-sklo-kamery-iphone-1414-plus?utm_source=heureka",
-      "price": 280.0,
+      "price": 281.0,
       "ean": "8596049169577",
       "reviews_count": 1,
       "reviews": [
@@ -441,7 +451,7 @@
     {
       "product_name": "3D analogový kryt joysticku (thumbstick) Meta Quest 3 / Quest 3S GM0111",
       "url": "https://www.express-servis.cz/p/3d-analogovy-kryt-joysticku-thumbstick-meta-quest-3-quest-3s?utm_source=heureka",
-      "price": 410.0,
+      "price": 409.0,
       "ean": "8597593041753",
       "reviews_count": 1,
       "reviews": [
@@ -599,6 +609,46 @@
       ]
     },
     {
+      "product_name": "Displej Samsung Galaxy A55 (A556 / 2024) 6,62\" – OLED Aftermarket Plus s rámem – modrý SAM3327",
+      "url": "https://www.express-servis.cz/p/displej-samsung-galaxy-a55-a556-2024-6-62-oled-aftermarket-plus-s-ramem-modry?utm_source=heureka",
+      "price": 984.0,
+      "ean": "8597593127174",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "23251609",
+          "rating_id_type": "product",
+          "unix_timestamp": 1790238176,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "",
+          "recommends": "",
+          "fingerprint": "f115d46f25216d2d0f7fe42bfe5d53279a67f382"
+        }
+      ]
+    },
+    {
+      "product_name": "LCD displej Samsung Galaxy A55 (A556 / 2024) – Incell Aftermarket – s rámem – námořnicky modrý SAM3328",
+      "url": "https://www.express-servis.cz/p/lcd-displej-samsung-galaxy-a55-a556-2024-incell-aftermarket-s-ramem-namornicky-modry?utm_source=heureka",
+      "price": 528.0,
+      "ean": "8597593127181",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "23251609",
+          "rating_id_type": "product",
+          "unix_timestamp": 1790238176,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "",
+          "recommends": "",
+          "fingerprint": "f115d46f25216d2d0f7fe42bfe5d53279a67f382"
+        }
+      ]
+    },
+    {
       "product_name": "Dotykový digitizér iPad 3 / iPad 4 – předinstalované tlačítko Home pro iPad 4 – Aftermarket Plus – černý IPD1467",
       "url": "https://www.express-servis.cz/p/dotykovy-digitizer-ipad-3-ipad-4-cerny-aftermarket?utm_source=heureka",
       "price": 174.0,
@@ -641,7 +691,7 @@
     {
       "product_name": "LCD Display + Dotyková Deska pro Realme 8 57983103156",
       "url": "https://www.express-servis.cz/p/lcd-display-a-dotykova-deska-realme-8?utm_source=heureka",
-      "price": 1089.0,
+      "price": 1120.0,
       "ean": "8596311146947",
       "reviews_count": 1,
       "reviews": [
@@ -681,7 +731,7 @@
     {
       "product_name": "EPICO 26800mAh multifunkční powerbanka - bílá 9915101100114",
       "url": "https://www.express-servis.cz/p/epico-26800mah-multifunkcni-powerbanka-bila?utm_source=heureka",
-      "price": 901.0,
+      "price": 928.0,
       "ean": "8596049155099",
       "reviews_count": 1,
       "reviews": [
@@ -721,7 +771,7 @@
     {
       "product_name": "Therabody JetBoots PRO Plus - Small JB0004130-3A1S",
       "url": "https://www.express-servis.cz/p/therabody-jetboots-pro-plus-regeneracni-boty-1?utm_source=heureka",
-      "price": 22428.0,
+      "price": 22644.0,
       "ean": "840295409276",
       "reviews_count": 1,
       "reviews": [
@@ -821,7 +871,7 @@
     {
       "product_name": "LCD Displej + Dotyková deska + Přední kryt Xiaomi Redmi 9T",
       "url": "https://www.express-servis.cz/p/lcd-displej-a-deska-pro-xiaomi-redmi-9t?utm_source=heureka",
-      "price": 342.0,
+      "price": 352.0,
       "ean": "8596311206580",
       "reviews_count": 1,
       "reviews": [
@@ -841,7 +891,7 @@
     {
       "product_name": "Baterie iPhone 13 Pro - podpora konfigurace BT0141",
       "url": "https://www.express-servis.cz/p/baterie-iphone-13-pro-podpora-konfigurace?utm_source=heureka",
-      "price": 480.0,
+      "price": 482.0,
       "ean": "8597593013187",
       "reviews_count": 1,
       "reviews": [
@@ -881,7 +931,7 @@
     {
       "product_name": "LCD displej iPhone 11 – Aftermarket AQ7 Incell IPH2476",
       "url": "https://www.express-servis.cz/p/lcd-displej-iphone-11-aftermarket-aq7-incell?utm_source=heureka",
-      "price": 391.0,
+      "price": 403.0,
       "ean": "8597593075345",
       "reviews_count": 1,
       "reviews": [
@@ -901,7 +951,7 @@
     {
       "product_name": "LCD displej iPhone 11 - Refurbished IPH0989",
       "url": "https://www.express-servis.cz/p/lcd-displej-iphone-11-refurbished?utm_source=heureka",
-      "price": 764.0,
+      "price": 787.0,
       "ean": "8597593014085",
       "reviews_count": 1,
       "reviews": [
