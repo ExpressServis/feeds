@@ -1,5 +1,5 @@
 {
-  "generated_at": 1797992472,
+  "generated_at": 1798078881,
   "stats": {
     "products_count": 48,
     "raw_reviews_in_feed": 48,
@@ -89,6 +89,26 @@
   },
   "products": [
     {
+      "product_name": "FPC konektor baterie Samsung Galaxy S22 / S22+ / S22 Ultra / S23+ / S23 Ultra / S25 Series / Z Flip 5 / Z Flip 6 / Z Fold 5 / Z Fold 6 / Z Fold 7 SAM6657",
+      "url": "https://www.express-servis.cz/p/fpc-konektor-baterie-samsung-galaxy-s22-s23-s25?utm_source=heureka",
+      "price": 59.0,
+      "ean": "8597593162014",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "16616510",
+          "rating_id_type": "offer",
+          "unix_timestamp": 1798041611,
+          "rating": 5.0,
+          "pros": "Dobrý poměr ceny (kvalita za cenu)",
+          "cons": "",
+          "summary": "",
+          "recommends": "1",
+          "fingerprint": "427d5ab55f36690cbe3050aafa1453b2ccd02180"
+        }
+      ]
+    },
+    {
       "product_name": "Kryt Apple iPhone 13 Mini zadní sklo bílé",
       "url": "https://www.express-servis.cz/p/zadni-sklo-iphone-13-mini-bile?utm_source=heureka",
       "price": 238.0,
@@ -105,26 +125,6 @@
           "summary": "",
           "recommends": "",
           "fingerprint": "73fd43aa3d102d4c96ce5e16f635a035f2cdcbc8"
-        }
-      ]
-    },
-    {
-      "product_name": "Sluchátko Xiaomi Redmi Note 13 4G XIA1084",
-      "url": "https://www.express-servis.cz/p/sluchatko-xiaomi-redmi-note-13-4g?utm_source=heureka",
-      "price": 92.0,
-      "ean": "8597593211521",
-      "reviews_count": 1,
-      "reviews": [
-        {
-          "rating_id": "23892346",
-          "rating_id_type": "product",
-          "unix_timestamp": 1797091363,
-          "rating": 5.0,
-          "pros": "",
-          "cons": "",
-          "summary": "",
-          "recommends": "",
-          "fingerprint": "f878c3b9a8195910df4d65eb7e097fc32e15d3fa"
         }
       ]
     },
@@ -251,7 +251,7 @@
     {
       "product_name": "Tactical MagForce Relief bezdrátová powerbanka 10000mAh 57983125419",
       "url": "https://www.express-servis.cz/p/tactical-magforce-relief-10000mah-bezdratova?utm_source=heureka",
-      "price": 1040.0,
+      "price": 875.0,
       "ean": "8596311276873",
       "reviews_count": 1,
       "reviews": [
@@ -511,7 +511,7 @@
     {
       "product_name": "Audio Board MacBook Air 13\" (A2337 / 2020) – Apple Genuine – stříbrné MAC0540",
       "url": "https://www.express-servis.cz/p/audio-board-macbook-air-13-a2337-2020-apple-genuine-stribrne?utm_source=heureka",
-      "price": 331.0,
+      "price": 330.0,
       "ean": "8597593039774",
       "reviews_count": 1,
       "reviews": [
@@ -651,7 +651,7 @@
     {
       "product_name": "Dotykový digitizér iPad 3 / iPad 4 – předinstalované tlačítko Home pro iPad 4 – Aftermarket Plus – černý IPD1467",
       "url": "https://www.express-servis.cz/p/dotykovy-digitizer-ipad-3-ipad-4-cerny-aftermarket?utm_source=heureka",
-      "price": 173.0,
+      "price": 174.0,
       "ean": "8597593074638",
       "reviews_count": 1,
       "reviews": [
