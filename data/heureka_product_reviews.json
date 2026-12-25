@@ -1,5 +1,5 @@
 {
-  "generated_at": 1798078881,
+  "generated_at": 1798165275,
   "stats": {
     "products_count": 48,
     "raw_reviews_in_feed": 48,
@@ -96,8 +96,8 @@
       "reviews_count": 1,
       "reviews": [
         {
-          "rating_id": "16616510",
-          "rating_id_type": "offer",
+          "rating_id": "23978491",
+          "rating_id_type": "product",
           "unix_timestamp": 1798041611,
           "rating": 5.0,
           "pros": "Dobrý poměr ceny (kvalita za cenu)",
