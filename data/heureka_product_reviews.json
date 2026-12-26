@@ -1,9 +1,9 @@
 {
-  "generated_at": 1798165275,
+  "generated_at": 1798251581,
   "stats": {
-    "products_count": 48,
-    "raw_reviews_in_feed": 48,
-    "saved_reviews": 48,
+    "products_count": 47,
+    "raw_reviews_in_feed": 47,
+    "saved_reviews": 47,
     "duplicates_within_product_skipped": 0,
     "cross_product_duplicates_count": 4
   },
@@ -1025,26 +1025,6 @@
           "summary": "",
           "recommends": "",
           "fingerprint": "6f177d79e0f4bb1861da359ab5d1f5def5e2c15f"
-        }
-      ]
-    },
-    {
-      "product_name": "Podlepení displeje iPhone 13 Mini - Originál Apple IPH1092",
-      "url": "https://www.express-servis.cz/p/podlepeni-displeje-iphone-13-mini-original-apple?utm_source=heureka",
-      "price": 97.0,
-      "ean": "8597593015167",
-      "reviews_count": 1,
-      "reviews": [
-        {
-          "rating_id": "22599485",
-          "rating_id_type": "product",
-          "unix_timestamp": 1782376815,
-          "rating": 5.0,
-          "pros": "",
-          "cons": "",
-          "summary": "",
-          "recommends": "",
-          "fingerprint": "a5f12fb92d7b877fecf8d05bf1be16cc9a79ebf8"
         }
       ]
     }
