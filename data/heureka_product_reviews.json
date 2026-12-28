@@ -1,13 +1,45 @@
 {
-  "generated_at": 1798338070,
+  "generated_at": 1798424542,
   "stats": {
-    "products_count": 47,
-    "raw_reviews_in_feed": 47,
-    "saved_reviews": 47,
+    "products_count": 54,
+    "raw_reviews_in_feed": 54,
+    "saved_reviews": 54,
     "duplicates_within_product_skipped": 0,
-    "cross_product_duplicates_count": 4
+    "cross_product_duplicates_count": 5
   },
   "cross_product_duplicates": {
+    "b9a0a4c62a129e85530d1fcf705d4dcf6c4844b3": [
+      {
+        "ean": "8597593076441",
+        "url": "https://www.express-servis.cz/p/displej-iphone-15-pro-max-refurbished-oled?utm_source=heureka",
+        "product_name": "Displej iPhone 15 Pro Max – Refurbished OLED IPH2567"
+      },
+      {
+        "ean": "8597593076427",
+        "url": "https://www.express-servis.cz/p/displej-iphone-15-pro-max-service-pack-proximity?utm_source=heureka",
+        "product_name": "Displej iPhone 15 Pro Max – Service Pack – s proximity obvodem IPH2565"
+      },
+      {
+        "ean": "8597593015006",
+        "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-apple-genuine?utm_source=heureka",
+        "product_name": "LCD displej iPhone 15 Pro Max - Apple Genuine IPH1081"
+      },
+      {
+        "ean": "8597593021489",
+        "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-soft-oled-aftermarket-pro?utm_source=heureka",
+        "product_name": "LCD displej iPhone 15 Pro Max - Soft OLED Aftermarket Pro IPH1646"
+      },
+      {
+        "ean": "8597593018663",
+        "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-hard-oled-aftermarket-plus-80-hz?utm_source=heureka",
+        "product_name": "LCD displej iPhone 15 Pro Max - Hard OLED Aftermarket Plus - 80 Hz IPH1426"
+      },
+      {
+        "ean": "8597593018441",
+        "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-incell-fhd-120-hz?utm_source=heureka",
+        "product_name": "LCD displej iPhone 15 Pro Max - Incell FHD - 120 Hz IPH1404"
+      }
+    ],
     "23df5f5b27f7fc3de09039aa909063be678379a8": [
       {
         "ean": "8596311231469",
@@ -88,6 +120,146 @@
     ]
   },
   "products": [
+    {
+      "product_name": "Displej iPhone 15 Pro Max – Refurbished OLED IPH2567",
+      "url": "https://www.express-servis.cz/p/displej-iphone-15-pro-max-refurbished-oled?utm_source=heureka",
+      "price": 5084.0,
+      "ean": "8597593076441",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "24001416",
+          "rating_id_type": "product",
+          "unix_timestamp": 1798354945,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "skvěle díky",
+          "recommends": "1",
+          "fingerprint": "b9a0a4c62a129e85530d1fcf705d4dcf6c4844b3"
+        }
+      ]
+    },
+    {
+      "product_name": "Displej iPhone 15 Pro Max – Service Pack – s proximity obvodem IPH2565",
+      "url": "https://www.express-servis.cz/p/displej-iphone-15-pro-max-service-pack-proximity?utm_source=heureka",
+      "price": 9859.0,
+      "ean": "8597593076427",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "24001416",
+          "rating_id_type": "product",
+          "unix_timestamp": 1798354945,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "skvěle díky",
+          "recommends": "1",
+          "fingerprint": "b9a0a4c62a129e85530d1fcf705d4dcf6c4844b3"
+        }
+      ]
+    },
+    {
+      "product_name": "LCD displej iPhone 15 Pro Max - Apple Genuine IPH1081",
+      "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-apple-genuine?utm_source=heureka",
+      "price": 10712.0,
+      "ean": "8597593015006",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "24001416",
+          "rating_id_type": "product",
+          "unix_timestamp": 1798354945,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "skvěle díky",
+          "recommends": "1",
+          "fingerprint": "b9a0a4c62a129e85530d1fcf705d4dcf6c4844b3"
+        }
+      ]
+    },
+    {
+      "product_name": "LCD displej iPhone 15 Pro Max - Soft OLED Aftermarket Pro IPH1646",
+      "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-soft-oled-aftermarket-pro?utm_source=heureka",
+      "price": 1478.0,
+      "ean": "8597593021489",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "24001416",
+          "rating_id_type": "product",
+          "unix_timestamp": 1798354945,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "skvěle díky",
+          "recommends": "1",
+          "fingerprint": "b9a0a4c62a129e85530d1fcf705d4dcf6c4844b3"
+        }
+      ]
+    },
+    {
+      "product_name": "LCD displej iPhone 15 Pro Max - Hard OLED Aftermarket Plus - 80 Hz IPH1426",
+      "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-hard-oled-aftermarket-plus-80-hz?utm_source=heureka",
+      "price": 1895.0,
+      "ean": "8597593018663",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "24001416",
+          "rating_id_type": "product",
+          "unix_timestamp": 1798354945,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "skvěle díky",
+          "recommends": "1",
+          "fingerprint": "b9a0a4c62a129e85530d1fcf705d4dcf6c4844b3"
+        }
+      ]
+    },
+    {
+      "product_name": "LCD displej iPhone 15 Pro Max - Incell FHD - 120 Hz IPH1404",
+      "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-incell-fhd-120-hz?utm_source=heureka",
+      "price": 765.0,
+      "ean": "8597593018441",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "24001416",
+          "rating_id_type": "product",
+          "unix_timestamp": 1798354945,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "skvěle díky",
+          "recommends": "1",
+          "fingerprint": "b9a0a4c62a129e85530d1fcf705d4dcf6c4844b3"
+        }
+      ]
+    },
+    {
+      "product_name": "Baterie iPhone 15 Pro Max - podpora konfigurace BT0151",
+      "url": "https://www.express-servis.cz/p/baterie-iphone-15-pro-max-podpora-konfigurace?utm_source=heureka",
+      "price": 513.0,
+      "ean": "8597593013286",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "24001410",
+          "rating_id_type": "product",
+          "unix_timestamp": 1798354866,
+          "rating": 5.0,
+          "pros": "Dobrý poměr ceny a kvality",
+          "cons": "",
+          "summary": "upravený výběr, očekávám vždy to nejlepší a ano, mám děkuji moc",
+          "recommends": "1",
+          "fingerprint": "79dd6619fc0de393deece4846d02962c776781c9"
+        }
+      ]
+    },
     {
       "product_name": "FPC konektor baterie Samsung Galaxy S22 / S22+ / S22 Ultra / S23+ / S23 Ultra / S25 Series / Z Flip 5 / Z Flip 6 / Z Fold 5 / Z Fold 6 / Z Fold 7 SAM6657",
       "url": "https://www.express-servis.cz/p/fpc-konektor-baterie-samsung-galaxy-s22-s23-s25?utm_source=heureka",
