@@ -1,9 +1,9 @@
 {
-  "generated_at": 1798424542,
+  "generated_at": 1798511558,
   "stats": {
-    "products_count": 54,
-    "raw_reviews_in_feed": 54,
-    "saved_reviews": 54,
+    "products_count": 55,
+    "raw_reviews_in_feed": 55,
+    "saved_reviews": 55,
     "duplicates_within_product_skipped": 0,
     "cross_product_duplicates_count": 5
   },
@@ -120,6 +120,46 @@
     ]
   },
   "products": [
+    {
+      "product_name": "Green Cell AP29 baterie - neoriginální",
+      "url": "https://www.express-servis.cz/p/baterie-macbook-pro-13-2016-2017-a1713?utm_source=heureka",
+      "price": 1135.0,
+      "ean": "8596115559837",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "24014626",
+          "rating_id_type": "product",
+          "unix_timestamp": 1798462567,
+          "rating": 5.0,
+          "pros": "Udávaná kapacita sedí\nDlouhá výdrž\nNízké zahřívání",
+          "cons": "",
+          "summary": "",
+          "recommends": "1",
+          "fingerprint": "c4b6b5c0f514d800997c12d7cdbf2d8520157e14"
+        }
+      ]
+    },
+    {
+      "product_name": "Tactical MagForce Relief bezdrátová powerbanka 10000mAh 57983125419",
+      "url": "https://www.express-servis.cz/p/tactical-magforce-relief-10000mah-bezdratova?utm_source=heureka",
+      "price": 875.0,
+      "ean": "8596311276873",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "24013945",
+          "rating_id_type": "product",
+          "unix_timestamp": 1798457107,
+          "rating": 5.0,
+          "pros": "Kvalitní zpracování\nDobrý poměr cena/výkon\nRychlé nabíjení",
+          "cons": "",
+          "summary": "",
+          "recommends": "1",
+          "fingerprint": "c2d4ff4757d832db8035a0fb4f9e483ceb246d12"
+        }
+      ]
+    },
     {
       "product_name": "Displej iPhone 15 Pro Max – Refurbished OLED IPH2567",
       "url": "https://www.express-servis.cz/p/displej-iphone-15-pro-max-refurbished-oled?utm_source=heureka",
@@ -1177,26 +1217,6 @@
           "summary": "",
           "recommends": "",
           "fingerprint": "d96b758e2945c81ce8555e8e0007d7ad1845cac9"
-        }
-      ]
-    },
-    {
-      "product_name": "BAKU B-7000 Lepidlo 50g",
-      "url": "https://www.express-servis.cz/p/lepidlo-b-7000-50ml-transparentni?utm_source=heureka",
-      "price": 95.0,
-      "ean": "8596115571044",
-      "reviews_count": 1,
-      "reviews": [
-        {
-          "rating_id": "22609923",
-          "rating_id_type": "product",
-          "unix_timestamp": 1782647263,
-          "rating": 5.0,
-          "pros": "",
-          "cons": "",
-          "summary": "",
-          "recommends": "",
-          "fingerprint": "6f177d79e0f4bb1861da359ab5d1f5def5e2c15f"
         }
       ]
     }
