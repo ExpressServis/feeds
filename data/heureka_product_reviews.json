@@ -1,14 +1,19 @@
 {
-  "generated_at": 1798511558,
+  "generated_at": 1798597289,
   "stats": {
-    "products_count": 55,
-    "raw_reviews_in_feed": 55,
-    "saved_reviews": 55,
+    "products_count": 57,
+    "raw_reviews_in_feed": 57,
+    "saved_reviews": 57,
     "duplicates_within_product_skipped": 0,
     "cross_product_duplicates_count": 5
   },
   "cross_product_duplicates": {
     "b9a0a4c62a129e85530d1fcf705d4dcf6c4844b3": [
+      {
+        "ean": "8596311307867",
+        "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-soft-oled-diagnostic?utm_source=heureka",
+        "product_name": "LCD displej iPhone 15 Pro Max – Soft OLED Diagnostic 57983130102"
+      },
       {
         "ean": "8597593076441",
         "url": "https://www.express-servis.cz/p/displej-iphone-15-pro-max-refurbished-oled?utm_source=heureka",
@@ -161,6 +166,26 @@
       ]
     },
     {
+      "product_name": "LCD displej iPhone 15 Pro Max – Soft OLED Diagnostic 57983130102",
+      "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-soft-oled-diagnostic?utm_source=heureka",
+      "price": 2087.0,
+      "ean": "8596311307867",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "24001416",
+          "rating_id_type": "product",
+          "unix_timestamp": 1798354945,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "skvěle díky",
+          "recommends": "1",
+          "fingerprint": "b9a0a4c62a129e85530d1fcf705d4dcf6c4844b3"
+        }
+      ]
+    },
+    {
       "product_name": "Displej iPhone 15 Pro Max – Refurbished OLED IPH2567",
       "url": "https://www.express-servis.cz/p/displej-iphone-15-pro-max-refurbished-oled?utm_source=heureka",
       "price": 5084.0,
@@ -223,7 +248,7 @@
     {
       "product_name": "LCD displej iPhone 15 Pro Max - Soft OLED Aftermarket Pro IPH1646",
       "url": "https://www.express-servis.cz/p/lcd-displej-iphone-15-pro-max-soft-oled-aftermarket-pro?utm_source=heureka",
-      "price": 1478.0,
+      "price": 1265.0,
       "ean": "8597593021489",
       "reviews_count": 1,
       "reviews": [
@@ -341,6 +366,26 @@
       ]
     },
     {
+      "product_name": "Sluchátko Xiaomi Redmi Note 13 4G XIA1084",
+      "url": "https://www.express-servis.cz/p/sluchatko-xiaomi-redmi-note-13-4g?utm_source=heureka",
+      "price": 92.0,
+      "ean": "8597593211521",
+      "reviews_count": 1,
+      "reviews": [
+        {
+          "rating_id": "23892346",
+          "rating_id_type": "product",
+          "unix_timestamp": 1797091363,
+          "rating": 5.0,
+          "pros": "",
+          "cons": "",
+          "summary": "",
+          "recommends": "",
+          "fingerprint": "f878c3b9a8195910df4d65eb7e097fc32e15d3fa"
+        }
+      ]
+    },
+    {
       "product_name": "FPC konektor baterie Samsung Galaxy S22 / S22+ / S22 Ultra / S23+ / S23 Ultra / S25 Series / Z Flip 5 / Z Flip 6 / Z Fold 5 / Z Fold 6 / Z Fold 7 SAM6657",
       "url": "https://www.express-servis.cz/p/fpc-konektor-baterie-samsung-galaxy-s22-s23-s25?utm_source=heureka",
       "price": 59.0,
@@ -423,7 +468,7 @@
     {
       "product_name": "Baterie PlayStation 5 (LIP1708) GM0554",
       "url": "https://www.express-servis.cz/p/baterie-playstation-5-lip1708?utm_source=heureka",
-      "price": 188.0,
+      "price": 187.0,
       "ean": "8597593046260",
       "reviews_count": 1,
       "reviews": [
@@ -563,7 +608,7 @@
     {
       "product_name": "Epico UNUM Aramid pouzdro pro AirPods Pro 3 - černá 94411191300001",
       "url": "https://www.express-servis.cz/p/epico-unum-aramid-pouzdro-airpods-pro-3-cerna?utm_source=heureka",
-      "price": 911.0,
+      "price": 939.0,
       "ean": "8596049203301",
       "reviews_count": 1,
       "reviews": [
@@ -583,7 +628,7 @@
     {
       "product_name": "IC čip správy napájení PMIC Nintendo Switch / Switch OLED (MAX77620AEWJ+T) GM0178",
       "url": "https://www.express-servis.cz/p/ic-cip-spravy-napajeni-pmic-nintendo-switch-switch-oled-max77620aewj-t?utm_source=heureka",
-      "price": 138.0,
+      "price": 137.0,
       "ean": "8597593042507",
       "reviews_count": 1,
       "reviews": [
@@ -603,7 +648,7 @@
     {
       "product_name": "3D joystick Xbox One / Series X s Hall senzory - zelený GM0090",
       "url": "https://www.express-servis.cz/p/3d-joystick-xbox-one-series-x-s-hall-senzory-zeleny?utm_source=heureka",
-      "price": 123.0,
+      "price": 124.0,
       "ean": "8597593022271",
       "reviews_count": 1,
       "reviews": [
@@ -623,7 +668,7 @@
     {
       "product_name": "IC čip Buck regulátor MAX77812 Nintendo Switch Lite / Switch OLED GM0303",
       "url": "https://www.express-servis.cz/p/ic-cip-buck-regulator-max77812-nintendo-switch-lite-switch-oled?utm_source=heureka",
-      "price": 144.0,
+      "price": 145.0,
       "ean": "8597593043757",
       "reviews_count": 1,
       "reviews": [
@@ -643,7 +688,7 @@
     {
       "product_name": "Epico Ochranné sklo zadní kamery pro iPhone 14 / 14 Plus 69412151000003",
       "url": "https://www.express-servis.cz/p/epico-zadni-sklo-kamery-iphone-1414-plus?utm_source=heureka",
-      "price": 281.0,
+      "price": 280.0,
       "ean": "8596049169577",
       "reviews_count": 1,
       "reviews": [
@@ -663,7 +708,7 @@
     {
       "product_name": "3D analogový kryt joysticku (thumbstick) Meta Quest 3 / Quest 3S GM0111",
       "url": "https://www.express-servis.cz/p/3d-analogovy-kryt-joysticku-thumbstick-meta-quest-3-quest-3s?utm_source=heureka",
-      "price": 410.0,
+      "price": 409.0,
       "ean": "8597593041753",
       "reviews_count": 1,
       "reviews": [
@@ -1023,7 +1068,7 @@
     {
       "product_name": "FD Blades Razor Blades - 5ks balení TL0073",
       "url": "https://www.express-servis.cz/p/fd-blades-razor-blades-5ks-kvalitni-cepele?utm_source=heureka",
-      "price": 6.0,
+      "price": 5.0,
       "ean": "8597593021137",
       "reviews_count": 1,
       "reviews": [
@@ -1163,7 +1208,7 @@
     {
       "product_name": "LCD displej iPhone 11 - Refurbished IPH0989",
       "url": "https://www.express-servis.cz/p/lcd-displej-iphone-11-refurbished?utm_source=heureka",
-      "price": 787.0,
+      "price": 703.0,
       "ean": "8597593014085",
       "reviews_count": 1,
       "reviews": [
